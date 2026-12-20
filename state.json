@@ -13,10 +13,10 @@
   },
   "B0H4PPV8MR": {
     "in_stock": false,
-    "is_prime": true
+    "is_prime": false
   },
   "B0HCXR5PWS": {
-    "in_stock": true,
+    "in_stock": false,
     "is_prime": true
   }
 }
